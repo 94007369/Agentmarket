@@ -1,0 +1,19 @@
+{
+  "name": "agentmarket",
+  "version": "0.1.0",
+  "description": "Decentralized Agent Marketplace on Monad using x402 protocol",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install": "npm install --legacy-peer-deps",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && node demo/run_demo.js",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "echo 'Backend is Node.js script-based, no build needed'",
+    "start:frontend": "cd frontend && npm run start",
+    "start:backend": "cd backend && node demo/run_demo.js"
+  }
+}

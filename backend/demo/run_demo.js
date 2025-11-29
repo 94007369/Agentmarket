@@ -26,7 +26,7 @@ async function main() {
 
   // Simulate creating a high-level user request -> decomposed to one subtask
   const taskId = ethers.keccak256(ethers.toUtf8Bytes("demo-task-" + Date.now()));
-  const paymentWei = ethers.parseUnits("0.01", "ether");
+  const paymentWei = ethers.parseUnits("0.0005", "ether"); // 0.0005 MON (small fee for demo)
 
   // 1) Lock funds in escrow (demonstrated via TaskManager.createTask then lockForTask)
   // Create task in TaskManager and forward funds to escrow (for demo, we call both separately)
