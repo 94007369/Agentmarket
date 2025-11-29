@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SpecializedAgent",
+  "type": "object",
+  "properties": {
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "api": {"type": "object"},
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "basePriceWei": {"type": "string"},
+        "unit": {"type": "string"}
+      }
+    },
+    "successRate": {"type": "number"},
+    "lifetimeEarningsWei": {"type": "string"}
+  },
+  "required": ["name", "description"]
+}

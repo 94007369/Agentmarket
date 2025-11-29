@@ -1,0 +1,14 @@
+{
+  "title": "Agent Page Mock",
+  "agent": {
+    "name": "PriceCompareAgent",
+    "description": "Compares prices across vendors and returns best offers.",
+    "pricing": {"basePriceWei": "10000000000000000", "unit": "per-call"},
+    "successRate": 0.982,
+    "lifetimeEarningsWei": "1234560000000000000",
+    "api": {
+      "inputs": [{"name": "query", "type": "string", "desc": "Search query"}],
+      "outputs": [{"name": "offers", "type": "array", "desc": "List of offers"}]
+    }
+  }
+}

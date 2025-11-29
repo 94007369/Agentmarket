@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "x402Settlement",
+  "type": "object",
+  "properties": {
+    "protocol": {"type": "string", "const": "x402"},
+    "taskId": {"type": "string"},
+    "payer": {"type": "string"},
+    "recipients": {"type": "array", "items": {"type": "string"}},
+    "shares": {"type": "array", "items": {"type": "integer"}},
+    "totalAmountWei": {"type": "string"},
+    "orchestratorSig": {"type": "string"}
+  },
+  "required": ["protocol","taskId","payer","recipients","shares","totalAmountWei","orchestratorSig"]
+}
